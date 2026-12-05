@@ -1,5 +1,47 @@
 [
  {
+  "id": "adidas-adipure-elite",
+  "date": "2026-12-01",
+  "status": "released",
+  "brand": "아디다스",
+  "model": "아디퓨어 엘리트",
+  "model_en": "adidas adiPure Elite",
+  "kind": "new-model",
+  "cats": [
+   "fg"
+  ],
+  "grades": [
+   "엘리트"
+  ],
+  "price": "$240~260",
+  "hook": "코파 퓨어 끝,<br>아디퓨어 귀환",
+  "points": [
+   "코파 퓨어를 대신하는 아디다스 새 가죽 라인, 페드리가 얼굴",
+   "앞발은 퀼팅 퓨어레더, 뒤쪽은 가벼운 메시",
+   "첫 색은 화이트·블랙·옐로, 12월 1일 판매 시작"
+  ],
+  "like": "g_copa3e",
+  "colors": [
+   "#f4f4f4",
+   "#e8f03a",
+   "#141414"
+  ],
+  "sources": [
+   {
+    "name": "adidas 뉴스룸",
+    "url": "https://news.adidas.com/football/adidas-introduces-all-new-adipure--the-return-of-leather-for-football-s-most-effortless-playmakers/s/ff3043f5-aeeb-47f1-bc08-b8bbd670322d"
+   },
+   {
+    "name": "House of Heat",
+    "url": "https://houseofheat.co/adidas/football-adipure-boots-launch"
+   },
+   {
+    "name": "Footwear Magazine",
+    "url": "https://footwearmagazine.com/adidas-adipure-elite-replaces-copa-pure-december-2026/"
+   }
+  ]
+ },
+ {
   "id": "leak-nike-mercurial-mamba-2026",
   "date": "2026-11-26",
   "status": "released",
